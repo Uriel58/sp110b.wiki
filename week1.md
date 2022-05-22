@@ -71,3 +71,153 @@ Disassembly of section .text:
   6d:   90                      nop  
   6e:   90                      nop  
   6f:   90                      nop   
+## 二  
+$ gcc -g fact.c -o fact  
+
+E320-teacher@DESKTOP-6F7H4R9 MINGW64 /d/ccc/sp/01-gcc/06-gdb/fact (master)  
+$ gdb fact.exe  
+GNU gdb (GDB) 8.1  
+Copyright (C) 2018 Free Software Foundation, Inc.  
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>  
+This is free software: you are free to change and redistribute it.  
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"  
+and "show warranty" for details.  
+This GDB was configured as "x86_64-w64-mingw32".  
+Type "show configuration" for configuration details.  
+For bug reporting instructions, please see:  
+<http://www.gnu.org/software/gdb/bugs/>.  
+---Type <return> to continue, or q <return> to quit---  
+Find the GDB manual and other documentation resources online at:  
+<http://www.gnu.org/software/gdb/documentation/>.  
+For help, type "help".  
+Type "apropos word" to search for commands related to "word"...  
+Reading symbols from fact.exe...done.  
+(gdb) r  
+Starting program: D:\ccc\sp\01-gcc\06-gdb\fact\fact.exe   
+[New Thread 6728.0xdc0]  
+[New Thread 6728.0x1d40]  
+factorial(5)=120  
+[Thread 6728.0x1d40 exited with code 0]  
+[Inferior 1 (process 6728) exited normally]  
+(gdb) break main  
+Breakpoint 1 at 0x401597: file fact.c, line 12.  
+(gdb) r  
+Starting program: D:\ccc\sp\01-gcc\06-gdb\fact\fact.exe   
+[New Thread 6272.0x3218]  
+[New Thread 6272.0x1eac]  
+
+Thread 1 hit Breakpoint 1, main () at fact.c:12  
+12          printf("factorial(5)=%d\n", factorial(5));  
+(gdb) n  
+factorial(5)=120   
+13      }  
+(gdb) n  
+0x00000000004013c7 in __tmainCRTStartup ()  
+(gdb) n  
+Single stepping until exit from function __tmainCRTStartup,  
+which has no line number information.  
+[Thread 6272.0x1eac exited with code 0]  
+[Inferior 1 (process 6272) exited normally]  
+(gdb)  
+The program is not being run.  
+(gdb) r   
+Starting program: D:\ccc\sp\01-gcc\06-gdb\fact\fact.exe    
+[New Thread 7872.0xc74]  
+[New Thread 7872.0x37dc]  
+
+Thread 1 hit Breakpoint 1, main () at fact.c:12  
+12          printf("factorial(5)=%d\n", factorial(5));  
+(gdb) s  
+factorial (n=5) at fact.c:4  
+4           int r = 1;  
+(gdb) n  
+5           for (int i=2; i<=n; i++) {  
+(gdb) n  
+6               r = r*i;  
+(gdb) n  
+5           for (int i=2; i<=n; i++) {  
+(gdb) n  
+6               r = r*i;  
+(gdb) n  
+5           for (int i=2; i<=n; i++) {  
+(gdb) n  
+6               r = r*i;  
+(gdb) p i  
+$1 = 4  
+(gdb) p r  
+$2 = 6    
+(gdb) n  
+5           for (int i=2; i<=n; i++) {  
+(gdb) p r  
+$3 = 24  
+(gdb) c  
+Continuing.  
+factorial(5)=120  
+[Thread 7872.0x37dc exited with code 0]  
+[Inferior 1 (process 7872) exited normally]  
+## 三   
+E320-teacher@DESKTOP-6F7H4R9 MINGW64 /d/ccc/sp/01-gcc/06-gdb/fact (master)  
+$ gcc -g fact_bug.c -o fact_bug  
+
+E320-teacher@DESKTOP-6F7H4R9 MINGW64 /d/ccc/sp/01-gcc/06-gdb/fact (master)  
+$ gdb fact_bug.exe  
+GNU gdb (GDB) 8.1  
+Copyright (C) 2018 Free Software Foundation, Inc.  
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>  
+This is free software: you are free to change and redistribute it.  
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"  
+and "show warranty" for details.  
+This GDB was configured as "x86_64-w64-mingw32".  
+Type "show configuration" for configuration details.  
+For bug reporting instructions, please see:  
+<http://www.gnu.org/software/gdb/bugs/>.  
+---Type <return> to continue, or q <return> to quit---  
+Find the GDB manual and other documentation resources online at:  
+<http://www.gnu.org/software/gdb/documentation/>.  
+For help, type "help".  
+Type "apropos word" to search for commands related to "word"...  
+Reading symbols from fact_bug.exe...done.  
+(gdb) r  
+Starting program: D:\ccc\sp\01-gcc\06-gdb\fact\fact_bug.exe   
+[New Thread 6164.0x29b0]  
+[New Thread 6164.0x84c]    
+factorial(5)=0  
+[Thread 6164.0x84c exited with code 0]  
+[Inferior 1 (process 6164) exited normally]  
+(gdb) break factorial  
+Breakpoint 1 at 0x40155b: file fact_bug.c, line 5.  
+(gdb) r  
+Starting program: D:\ccc\sp\01-gcc\06-gdb\fact\fact_bug.exe   
+[New Thread 13504.0x718]  
+[New Thread 13504.0x3490]  
+
+Thread 1 hit Breakpoint 1, factorial (n=5) at fact_bug.c:5  
+5           for (int i=2; i<=n; i++) {  
+(gdb) p r  
+$1 = 0  
+(gdb) p i  
+$2 = 0  
+(gdb) n  
+6               r = r*i;  
+(gdb) p i  
+$3 = 2  
+(gdb) p r  
+$4 = 0  
+(gdb) r  
+The program being debugged has been started already.  
+Start it from the beginning? (y or n) y  
+Starting program: D:\ccc\sp\01-gcc\06-gdb\fact\fact_bug.exe   
+[New Thread 1568.0x15f8]  
+[New Thread 1568.0x2548]  
+
+Thread 1 hit Breakpoint 1, factorial (n=5) at fact_bug.c:5  
+5           for (int i=2; i<=n; i++) {  
+(gdb) p r=1  
+$5 = 1  
+(gdb) p r  
+$6 = 1  
+(gdb) c  
+Continuing.  
+factorial(5)=120  
+[Thread 1568.0x2548 exited with code 0]  
+[Inferior 1 (process 1568) exited normally]  
