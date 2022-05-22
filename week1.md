@@ -2,9 +2,18 @@
 * [MSYS2 MinGW x86](http://www.msys2.org/)    
 * [WSL(wsl)](https://docs.microsoft.com/zh-tw/windows/wsl/install)  
 * pacman -S gcc  
-* ex:$ gcc sum.c -o sum $ ./sum    
-# 系統程式
-* slideshare 系統程式 cookmit  
+* ex:$ gcc sum.c -o sum (有執行檔) $ ./sum(跑執行檔.exe)  
+* $gcc -g fact_bug.c -o fact_bug  
+* $gcc fact_bug.exe  
+## 執行相關指令  
+1. r=run  
+2. n=next  
+3. b =break    
+4. c=continue  
+5. p=print  
+6. s=step  
+# 系統程式  
+* [slideshare 系統程式 cookmit](https://www.slideshare.net/ccckmit/1-73472884)  
 1. 系統軟體:程式設計師
   * 試算表、瀏覽器、排版軟體  
 2. 系統程式設計:一般大眾  
@@ -23,7 +32,8 @@
 3. 目的碼 -> 連結器 -> 可執行檔  
 4. 可執行檔 -> 載入器 -> 記憶體  
 5. 開始執行  
-# 補充資料
+# 補充資料  
+## * 鍾誠老師的範例   
 ## 一  
 $ objdump -d sum.o  
 
