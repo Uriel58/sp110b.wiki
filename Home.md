@@ -11,5 +11,10 @@
 [第九周](https://www.facebook.com/ccckmit/videos/1029616564331341)   
 [第十周](https://www.facebook.com/ccckmit/videos/733581267645146)  
 [第十一周](https://www.facebook.com/ccckmit/videos/966197364065283)  
-[第十二周]()  
-
+[第十二周](https://www.facebook.com/ccckmit/videos/1045009486398171)  
+[第十三周]()  
+[第十三周]()  
+[第十三周]()  
+[第十三周]()  
+[第十三周]()  
+[第十三周]()  
