@@ -5,6 +5,7 @@
 * ex:$ gcc sum.c -o sum (有執行檔) $ ./sum(跑執行檔.exe)  
 * $gcc -g fact_bug.c -o fact_bug  
 * $gcc fact_bug.exe  
+* 程式語言名稱(sh c )+前後各3` 可複製...    
 ## 執行相關指令  
 1. r=run  
 2. n=next  
@@ -35,6 +36,8 @@
 # 補充資料  
 ## * 鍾誠老師的範例   
 ## 一  
+```sh
+
 $ objdump -d sum.o  
 
 sum.o:     file format pe-x86-64  
@@ -81,7 +84,9 @@ Disassembly of section .text:
   6d:   90                      nop  
   6e:   90                      nop  
   6f:   90                      nop   
+```
 ## 二  
+```sh
 $ gcc -g fact.c -o fact  
 
 E320-teacher@DESKTOP-6F7H4R9 MINGW64 /d/ccc/sp/01-gcc/06-gdb/fact (master)  
@@ -165,7 +170,9 @@ Continuing.
 factorial(5)=120  
 [Thread 7872.0x37dc exited with code 0]  
 [Inferior 1 (process 7872) exited normally]  
+```
 ## 三   
+```sh
 E320-teacher@DESKTOP-6F7H4R9 MINGW64 /d/ccc/sp/01-gcc/06-gdb/fact (master)  
 $ gcc -g fact_bug.c -o fact_bug  
 
@@ -230,4 +237,5 @@ $6 = 1
 Continuing.  
 factorial(5)=120  
 [Thread 1568.0x2548 exited with code 0]  
-[Inferior 1 (process 1568) exited normally]  
+[Inferior 1 (process 1568) exited normally] 
+``` 
