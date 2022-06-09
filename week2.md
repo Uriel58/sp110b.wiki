@@ -242,7 +242,7 @@ M:處理器模式(Mode)
 </body>
 </html>
 
-![image](https://github.com/Uriel58/sp110b/blob/master/MM2.jpg)
+![image](MM2.jpg)
 
 <html>
 <body>
