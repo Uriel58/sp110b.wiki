@@ -241,4 +241,26 @@ M:處理器模式(Mode)
 <!--EndFragment-->
 </body>
 </html>
+
 ![image](https://github.com/Uriel58/sp110b/blob/master/MM2.jpg)
+
+<html>
+<body>
+<!--StartFragment--><!DOCTYPE html><h3 class="md-end-block md-heading" mdtype="heading" cid="n3211" style="box-sizing: border-box; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.5em; margin-top: 1rem; margin-bottom: 1rem; position: relative; font-weight: bold; line-height: 1.43; cursor: text; white-space: pre-wrap; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="md-plain" md-inline="plain" style="box-sizing: border-box;">IA32的常用暫存器</span></h3><figure class="md-table-fig" cid="n3243" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+
+通用暫存器 | EAX,EBX,ECX,EDX
+-- | --
+狀態暫存器 | EFLAGS
+程式計數器 | EIP
+基底暫存器 | EBP
+堆疊暫存器 | ESP
+來源指標 | ESI
+目的指標 | EDI
+程式段 | CS
+堆疊段 | SS
+資料段 | DS
+延伸段 | ES,FS,GS
+
+</figure><!--EndFragment-->
+</body>
+</html>
