@@ -264,3 +264,46 @@ M:處理器模式(Mode)
 </figure><!--EndFragment-->
 </body>
 </html>
+* AH AL(8+8 bits)
+
+* AX(16 bits)
+
+* EAX(32 bits)
+
+#### ADD指令的六種參數組合形式
+
+1. ADD reg, reg 
+
+2. ADD reg, mem
+
+3. ADD mem, reg
+
+4.  ADD reg, imm
+
+5. ADD mem, imm
+
+6. ADD accum, imm
+
+   
+
+#### MOV指令的九種數組合形式
+
+1. MOV reg, reg  
+
+2. MOV mem, reg  
+
+3. MOV reg16, segreg  
+
+4.  MOV segreg, reg16  
+
+5. MOV mem, imm  
+
+6. MOV mem16, segreg  
+
+7. MOV reg, mem
+
+8. MOV segreg, mem16
+
+9. MOV reg, imm
+
+   
