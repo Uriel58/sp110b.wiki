@@ -306,4 +306,34 @@ M:處理器模式(Mode)
 
 9. MOV reg, imm
 
-   
+<html>
+<body>
+<!--StartFragment--><!DOCTYPE html><figure class="md-table-fig" cid="n3615" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+
+類型 | 代表指令 | 屬於本類型的指令
+-- | -- | --
+運算 | ADD | ADD, SUB, ADC, MUL, DIV, IDIV. IMUL, SBB
+運輯 | AND | AND, OR, NOT, XOR, NEG
+位元 | BT | 清除:CLC,CLD,CLI,CMC
+位元 | BT | 設定: SET, STC,STD,STI
+位元 | BT | 測 :BT, BTC, BTR, BTS, TEST
+副程式 | CALL | CALL, RET, RETN, RETF
+轉換 | CBW | CBW, CDQ, CWD
+比較 | CMP | CMP, CMPS, CMPSB, CMPSW, CMPSD, CMPXCHG
+字元調整 | AAA | AAA, AAD, AAM, AAS. DAA, DAS
+交換 | SWAP | BSWAP, XCHG, XADD, XLAT, XLATB
+增減 | INC | INC,DEC
+框架 | ENTER | ENTER, LEAVE
+暫停 | HLT | HLT, NOP
+輸入 | IN | IN, INS, INSB. INSW, INSD
+輸出 | OUT | OUT, OUTS, OUTSB, OUTSW, OUTSD
+中斷 | INT | INTO, IRET
+跳躍 | JMP | JA, JNA, JAE, JNAE, JB, JNB, JBE, JNBE, JG, JNG, JGE, JNGE, JL, JNL,JLE, JCXZ, JECXZ
+載入儲存 | LEA | LEA, LDS,LES, LFS, LGS, LSS, LAHR, LAHF, SAHF
+週圈 | LOOP | LOOP, LOOPW, LOOPD, LOOPE, LOOPZ, LOOPNE, LOOPNZ
+重複 | REP | REP, REPZ, REPE, REPNE, PEPNZ
+移動 | MOV | MOV, MOVSX, MOVZX
+
+</figure><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>   
