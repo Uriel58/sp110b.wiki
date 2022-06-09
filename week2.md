@@ -1,4 +1,4 @@
-# 寫C語言注意事項26:56  
+# 寫C語言注意事項   
 * 容易寫出不是自己要的，但沒出錯  
 * 寫程式要仔細  
 * 語法要注意  
@@ -133,3 +133,88 @@ OP   31-24 | Cx (24 bits) 23-0
 </figure><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><!DOCTYPE html><ul class="ul-list" cid="n2578" mdtype="list" data-mark="*" style="box-sizing: border-box; margin: 0.8em 0px; padding-left: 30px; position: relative; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n2581" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; display: list-item;"><p cid="n2582" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin: 0px 0px 0.5rem; white-space: pre-wrap; position: relative;"><span md-inline="plain" class="md-plain md-expand" style="box-sizing: border-box;">狀態暫存器Status Word (SW)</span></p></li></ul><figure class="md-table-fig" cid="n2539" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+
+條 | 件 | 旗 | 標 | 保留 | 中 | 斷 | 保留 | 模式
+-- | -- | -- | -- | -- | -- | -- | -- | --
+N | Z | C | V |   | I | T |   | M
+31 | 30 | 29 | 28 | 27-8 | 7 | 6 | 5-1 | 0
+
+</figure><!--EndFragment-->
+</body>
+</html>
+
+N:負旗標(Negative)
+
+Z:零旗標(Zero)
+
+* 條件旗標的N、Z旗值,可以用表比較結果,當行CMP Ra,Rb動作後,可能有下列情形  
+   ​		1. ​若Ra>Rb,則N=0,Z=0。  
+  ​		2. 若Ra<Rb,則N=1,Z=0。  
+  ​		3. 若Ra=Rb,則N=0,Z=1。  
+* 如此,用來進行條件跳躍的 JGT、JGE、JLT、JLE、JEQ、JNE 等指令,就可以根據N、Z標決定是否進行跳躍  
+
+C:進位旗標(Carry)  
+
+V:溢位旗標(Overflow)  
+
+1:中斷位元(Interrupt)  
+
+T:軟體中斷位元(Trap)  
+
+M:處理器模式(Mode)  
+
+- M-0:使用者模式
+
+- M=1:特權模式
+### 一.定址模式
+
+* CPUO的定址模式可分為三種
+
+  - ​		立即定址:LDI
+
+  - ​		相對定址:LD、ST、LDB、STB
+
+  - ​        索引定址:LDR、STR、LBR、SBR
+
+    
+
+### 二.立即定址
+
+* 格式:LDI Ra,Rb+CX
+  * 範例1:
+    -  LDI R1, R2+100
+    - 說明:將R2+100放入R1.相當於R1=R2+100
+  * 範例2:
+    * LDI R1, R0+100
+    * 說明:R1=R0+100-100,可以簡寫為LDI R1,100
+
+### 三.相對定址
+
+* 指令:LD,ST, LDB, STB
+  * 範例1:
+    -  LD R1, [R2+100]
+    - R1=【R2+100,取出記憶體位址R2+100的内容·放入R1當中
+  * 範例2:
+    * ST R1, [R2+100]
+    * 將R1的內容存入R2+100的記憶體中
+
+### 四.索引定址
+
+* 指令:LDR,STR,LBR,SBR
+  * 範例:
+    -  LDR R1, [R2+R3]
+
+### 五.絕對定址
+
+* 說明:
+  * 直接存取記憶體絕對位址內容的方法
+  * 範例:
+    - LD R1,[100] 
+  * 說明:CPU0中欲使用絕對定法,用RO作為基底
+  * 範例:
+    * ST R1, [R0+100]
+    * 說明:因為R0暫存器永遠為0因此上述指令相於 LD R1,[100]
