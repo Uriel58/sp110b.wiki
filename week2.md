@@ -690,3 +690,48 @@ M:處理器模式(Mode)
   * 範例
     * 我們可讓使用者在程式中輸入某個函式庫名稱,然後立刻用『動態載入技術』載入該函式庫執行。
     * 這使得程式具有較大的彈性,我們可在必要時呼叫動態載入器,讓使用者決定載入哪些函式庫
+### 實務案例(一)GNU連結工具
+
+* GNU的連結工具
+  * 主要為d(也可用cc代替c)
+
+* GNU 的目的檔工具
+  * objdump:觀察目的檔
+  * objcopy:目的檔複製修改
+  * nm:符號表列印
+
+### 實務案例(二)目的檔格式
+
+* Linux的目的檔
+  * 早期:a.out式
+  * 現在:ELF格式
+
+* Windows的目的檔
+  * 早期:.com檔案
+  * 現在:PE/COFF格式
+
+### 實務案例(三):Linux動態載入技術
+
+* 說明
+  * 動態載入技術,是允許程式在執行時期,再決定要載入哪個函式庫的技術。
+<html>
+<body>
+<!--StartFragment--><!DOCTYPE html>
+
+工具 | 工具類型 | 說明
+-- | -- | --
+gcc | C語言編譯器,GNU C Compiler | 範例:gcc hello.c -o hello.o
+as^6 | 組譯器Assembler | 範例:as hello.s -o hello.o  說明:將hello.s組hello.o
+Id^7 | 連結器Linker | 範例:Id -o abc.o a.o b.o c.o  說明:將a.o,b.o,c.o成執行檔abc.o
+ar | 函式庫製作Archive | 範例:ar -r libabc.a a.o b.o c.o  說明:將ao,b.o,c.o包裝函數庫libabc.a
+nm | name mangling^8 目標檔中的符號 | 範例:nm hello.o 說明:看hello.o目標档的符號表
+objdump | Object File Dump目標檔傾印 | 範例:objdump -x hello.o 說明:查者目標檔資訊
+objcopy | Object File Copy複製/轉換目標檔 | 範例 : objcopy -O binary hello.elf hello.bin  説明:將elf檔轉換為binary檔
+strip | Strip去除除錯資訊 | 範例:strip a.o  說明:把a.o當中的字串表與除錯資訊去除
+strings | 觀看字串表 | 範例:strings a.o  說明:看a.0檔中的字串表,會顯示符號名稱、分段名稱
+Itrace | 追蹤函數呼叫路徑 | 範例:Itrace a.o 說明:追蹤函數呼叫路徑(在Cygwin中沒有)
+
+<!--EndFragment-->
+</body>
+</html>
+![image](MM5.png)  
