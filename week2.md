@@ -403,3 +403,7 @@ M:處理器模式(Mode)
   * Cygwin中的 gcc
   * Linux平台中的gcc
 
+# 四  
+
+![image](MM3.png)
+![image](MM4.png)
