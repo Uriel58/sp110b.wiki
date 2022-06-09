@@ -241,4 +241,4 @@ M:處理器模式(Mode)
 <!--EndFragment-->
 </body>
 </html>
-![MM2](https://github.com/Uriel58/sp110b/blob/master/MM2.jpg)
+![MM2.jpg](https://github.com/Uriel58/sp110b/blob/master/MM2.jpg)
