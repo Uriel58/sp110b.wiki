@@ -63,26 +63,4 @@ A | SHR | 1F | 向右移位 | SHR Ra, Rb, Cx | Ra ← Rb >> Cx
 </figure><!--EndFragment-->
 </body>
 </html>
-<html>
-<body>
-<!--StartFragment--><!DOCTYPE html>
 
-類型 | 指令 | OP | 說明 | 語法 | 語義
--- | -- | -- | -- | -- | --
-A | CMP | 10 | 比較 | CMP Ra, Rb | SW ← Ra >=< Rb
-A | MOV | 12 | 移動 | MOV Ra, Rb | Ra ← Rb
-A | ADD | 13 | 加法 | ADD Ra, Rb, Rc | Ra ← Rb+Rc
-A | SUB | 14 | 減法 | SUB Ra, Rb, Rc | Ra ← Rb-Rc
-A | MUL | 15 | 乘法 | MUL Ra, Rb, Rc | Ra ←Rb*Rc
-A | DIV | 16 | 除法 | DIV Ra, Rb, Rc | Ra ← Rb/Rc
-A | AND | 18 | 活首 AND | AND Ra, Rb, Rc | Ra ← Rb and Rc
-A | OR | 19 | 邏輯OR | OR Ra, Rb, Rc | Ra ← Rb or Rc
-A | XOR | 1A | 活首 XOR | XOR Ra, Rb, Rc | Ra ← Rb xor Rc
-A | ROL+ | 1C | 向左旋轉 | ROL Ra, Rb, Cx | Ra ← Rb rol Cx
-A | ROR | 1D | 向右旋轉 | ROR Ra, Rb, Cx | Ra ← Rb ror Cx
-A | SHL | 1E | 向左移位 | SHL Ra, Rb, Cx | Ra ←Rb << Cx
-A | SHR | 1F | 向右移位 | SHR Ra, Rb, Cx | Ra ← Rb >> Cx
-
-<!--EndFragment-->
-</body>
-</html>  
