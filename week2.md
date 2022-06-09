@@ -42,14 +42,14 @@
 
 <html>
 <body>
-<!--StartFragment--><!DOCTYPE html><ul class="ul-list" cid="n717" mdtype="list" data-mark="*" style="box-sizing: border-box; margin: 0.8em 0px; padding-left: 30px; position: relative; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n747" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative;"><p cid="n748" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin: 0px 0px 0.5rem; white-space: pre-wrap; position: relative;"><span md-inline="plain" class="md-plain md-expand" style="box-sizing: border-box;">類型:運算指令</span></p></li></ul><figure class="md-table-fig" cid="n487" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+<!--StartFragment--><!DOCTYPE html><ol class="ol-list" cid="n748" mdtype="list" style="box-sizing: border-box; margin: 0.8em 0px; padding-left: 30px; position: relative; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item md-focus-container" cid="n1457" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative;"><p cid="n1458" mdtype="paragraph" class="md-end-block md-p md-focus" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin: 0px 0px 0.5rem; white-space: pre-wrap; position: relative;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">類型:運算指令</span></p></li></ol><figure class="md-table-fig" cid="n487" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
 
 類型 | 指令 | OP | 說明 | 語法 | 語義
 -- | -- | -- | -- | -- | --
 A | CMP | 10 | 比較 | CMP Ra, Rb | SW ← Ra >=< Rb
 A | MOV | 12 | 移動 | MOV Ra, Rb | Ra ← Rb
 A | ADD | 13 | 加法 | ADD Ra, Rb, Rc | Ra ← Rb+Rc
-A | SUB | 14 | 減法 | SUB Ra, Rb, Rc | Ra ← Rb-Rc
+A | SUB | 14 | 減法 | SUB Ra, Rb, Rc | Ra ← Rb←Rc
 A | MUL | 15 | 乘法 | MUL Ra, Rb, Rc | Ra ←Rb*Rc
 A | DIV | 16 | 除法 | DIV Ra, Rb, Rc | Ra ← Rb/Rc
 A | AND | 18 | 活首 AND | AND Ra, Rb, Rc | Ra ← Rb and Rc
@@ -59,6 +59,27 @@ A | ROL+ | 1C | 向左旋轉 | ROL Ra, Rb, Cx | Ra ← Rb rol Cx
 A | ROR | 1D | 向右旋轉 | ROR Ra, Rb, Cx | Ra ← Rb ror Cx
 A | SHL | 1E | 向左移位 | SHL Ra, Rb, Cx | Ra ←Rb << Cx
 A | SHR | 1F | 向右移位 | SHR Ra, Rb, Cx | Ra ← Rb >> Cx
+
+</figure><!--EndFragment-->
+</body>
+</html>
+------------------------------------------------------------------------------------------------  
+<html>
+<body>
+<!--StartFragment--><!DOCTYPE html><ol class="ol-list" start="2" cid="n1452" mdtype="list" style="box-sizing: border-box; margin: 0.8em 0px; padding-left: 30px; position: relative; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n1455" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative;"><p cid="n1456" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin: 0px 0px 0.5rem; white-space: pre-wrap; position: relative;"><span md-inline="plain" class="md-plain md-expand" style="box-sizing: border-box;">類型:跳躍指令</span></p></li></ol><figure class="md-table-fig" cid="n1370" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+
+格式 | 指令 | OP | 說明 | 语法 | 語義
+-- | -- | -- | -- | -- | --
+J | JEQ^5 | 20 | 跳躍(相等) | JEQ Cx | if SW(=) PC ←PC+Cx
+J | JNE | 21 | 跳躍(不相等) | JNE Cx | if SW(!=) PC ← PC+Cx
+J | JLT | 22 | 跳躍(<) | JLT Cx | if SW(<) PC ←PC+Cx
+J | JGT | 23 | 跳躍(>) | JGT Cx | If SW(>) PC ← PC+Cx
+J | JLE | 24 | 跳躍(<=) | JLE Cx | if SW(<=) PC ← PC+Cx
+J | JGE | 25 | 跳躍( >=) | JGE Cx | f SW(>=) PC ←PC+Cx
+J | JMP | 26 | 跳躍(無條件) | JMP Cx | PC ← PC+Cx
+J | SWI^5 | 2A | 軟體中斷 | SWI Cx | LR ← PC; PC ←Cx
+J | CALL | 2B | 跳到副程式 | CALL Cx | LR← PC; PC ←PC+Cx
+J | RET | 2C | 返回 | RET | PC ←LR
 
 </figure><!--EndFragment-->
 </body>
