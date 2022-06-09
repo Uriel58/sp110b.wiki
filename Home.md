@@ -19,3 +19,4 @@
 [第十七周](https://www.facebook.com/ccckmit/videos/773233214058570)  
 [第十八周]()  
 [輔助](http://moodle.khgs.tn.edu.tw/moodle/help.php?file=markdown.html)
+[輔助2](https://w88653.pixnet.net/blog/post/38608812-md%E2%94%82%E7%89%B9%E6%AE%8A%E7%AC%A6%E8%99%9F)
