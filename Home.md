@@ -1,5 +1,6 @@
 # 老師的網址
 [講義](https://speakerdeck.com/ccckmit)  
+[額外資料](https://kinmen6.com/root/%E7%A8%8B%E5%BC%8F%E4%BA%BA)
 [範例](https://gitlab.com/ccc110/sp/-/tree/master)  
 [第一周](https://www.youtube.com/watch?v=uscqVUP-9uM&ab_channel=%E9%99%B3%E9%8D%BE%E8%AA%A0)  
 [第二周](https://www.facebook.com/ccckmit/videos/2738410292969713)  
