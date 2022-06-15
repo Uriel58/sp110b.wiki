@@ -21,4 +21,10 @@
 [第十七周](https://www.facebook.com/ccckmit/videos/773233214058570)  
 [第十八周](https://www.facebook.com/ccckmit/videos/1167570460456806)  
 [輔助](http://moodle.khgs.tn.edu.tw/moodle/help.php?file=markdown.html)
-[輔助2](https://w88653.pixnet.net/blog/post/38608812-md%E2%94%82%E7%89%B9%E6%AE%8A%E7%AC%A6%E8%99%9F)
+[輔助2](https://w88653.pixnet.net/blog/post/38608812-md%E2%94%82%E7%89%B9%E6%AE%8A%E7%AC%A6%E8%99%9F)  
+https://pages.cs.wisc.edu/~remzi/OSTEP/  
+https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf  
+https://github.com/riscv2os/riscv2os   
+https://github.com/riscv2os/xv7  
+https://github.com/monkey2000/xv6-riscv-fall19  
+https://blog.mky.moe/mit6828/menu/  
